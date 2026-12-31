@@ -20,7 +20,8 @@ lock_screen = true
 offline = false
 
 [appearance]
-icons_offered = false
+icon_theme = "Colloid"
+icons_offered = true
 bar_icons = "monochrome"
 launcher_icons = "color"
 launcher_icon = "mandara"
@@ -65,27 +66,9 @@ panel_radius = 26.0
 show_seconds = false
 opacity = 1.0
 blur = false
-left = [
-    "launcher",
-    "workspaces",
-    "active-window",
-]
-center = [
-    "clock",
-    "media",
-]
-right = [
-    "weather",
-    "resources",
-    "clipboard",
-    "screenshot",
-    "tray",
-    "network",
-    "bluetooth",
-    "audio",
-    "notifications",
-    "session",
-]
+left = ["workspaces"]
+center = ["clock"]
+right = ["tray", "network", "audio", "battery", "notifications"]
 click_through = false
 right_click = "main-menu"
 right_click_gaps = false
@@ -93,7 +76,7 @@ over_fullscreen = false
 chip_padding = 9.0
 chip_spacing = 2.0
 tint = 0.0
-rim_width = 1.0
+rim_width = 0.0
 rim_intensity = 1.0
 shadow = false
 shadow_strength = 0.5
@@ -105,7 +88,7 @@ floating_frame = false
 compact_height = 24.0
 notch_width = 0.82
 capsules = false
-accent_line = true
+accent_line = false
 vertical_width = 40.0
 screen_frame = false
 frame_thickness = 6.0
@@ -204,7 +187,7 @@ depth_effect = true
 clock_x = 0.5
 clock_y = 0.32
 clock_scale = 1.0
-desktop_clock = true
+desktop_clock = false
 clock_style = "stacked"
 show_date = true
 show_weather = true
@@ -1544,7 +1527,7 @@ animate_while_covered = false
 
 [[desktop.widgets.items]]
 id = "depth-clock"
-enabled = true
+enabled = false
 kind = "clock"
 face = "stacked"
 seconds = false
