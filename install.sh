@@ -52,6 +52,7 @@ echo ""
 info "Linking configuration files..."
 
 link "niri" "niri"
+link "dms/settings.json" "dms/settings.json"
 link "fish" "fish"
 link "starship/starship.toml" "starship.toml"
 link "fastfetch" "fastfetch"
