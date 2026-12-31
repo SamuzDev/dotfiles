@@ -22,6 +22,8 @@ binds {
     Mod+F1                              hotkey-overlay-title="Keybind Cheatsheet" { spawn "dms" "ipc" "call" "keybinds" "toggle" "niri"; }
     Mod+Shift+C                         hotkey-overlay-title="Color Picker" { spawn "dms" "ipc" "call" "color-picker" "toggle"; }
 
+    Ctrl+Shift+W                        hotkey-overlay-title="Wallhaven" { spawn "dms" "ipc" "call" "wallhavenCarousel" "toggle"; }
+
     // ─── Applications ───
     Mod+Return                          hotkey-overlay-title="Open Terminal: WezTerm" { spawn "wezterm"; }
     Mod+B                               hotkey-overlay-title="Open Browser: zen browser" { spawn "zen-browser"; }
