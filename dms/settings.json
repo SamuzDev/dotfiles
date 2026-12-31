@@ -335,5 +335,7 @@
         "showOnOverviewOnly": true
       }
     }
-  ]
+  ],
+  "blurWallpaperOnOverview": true,
+  "blurredWallpaperLayer": true
 }
