@@ -320,14 +320,20 @@
       "widgetType": "desktopClock",
       "name": "Reloj",
       "enabled": true,
-      "config": {}
+      "config": {
+        "showOnOverview": true,
+        "showOnOverviewOnly": true
+      }
     },
     {
       "id": "dw_sys",
       "widgetType": "systemMonitor",
       "name": "Sistema",
       "enabled": true,
-      "config": {}
+      "config": {
+        "showOnOverview": true,
+        "showOnOverviewOnly": true
+      }
     }
   ]
 }
