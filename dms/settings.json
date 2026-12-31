@@ -313,5 +313,21 @@
       "h": 1,
       "small": true
     }
+  ],
+  "desktopWidgetInstances": [
+    {
+      "id": "dw_clock",
+      "widgetType": "desktopClock",
+      "name": "Reloj",
+      "enabled": true,
+      "config": {}
+    },
+    {
+      "id": "dw_sys",
+      "widgetType": "systemMonitor",
+      "name": "Sistema",
+      "enabled": true,
+      "config": {}
+    }
   ]
 }
