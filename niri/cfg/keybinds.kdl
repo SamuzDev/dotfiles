@@ -27,8 +27,6 @@ binds {
     // ─── Applications ───
     Mod+Return                          hotkey-overlay-title="Open Terminal: WezTerm" { spawn "wezterm"; }
     Mod+B                               hotkey-overlay-title="Open Browser: zen browser" { spawn "zen-browser"; }
-    Mod+U                               hotkey-overlay-title="Toggle Coucou: Mochi" { spawn "coucou" "--shortcut" "toggleIsland"; }
-    Mod+Shift+U                         hotkey-overlay-title="Quit Coucou: Mochi" { spawn "pkill" "coucou"; }
 
     Mod+D { spawn "wezterm" "start" "--" "concord"; }
 
