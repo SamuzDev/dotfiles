@@ -1,6 +1,6 @@
 #!/bin/bash
 # Dotfiles installer for samuz's setup
-# niri + mandara + fish + starship
+# niri + Dux Shell + fish + starship
 
 set -e
 
@@ -60,7 +60,6 @@ link "btop" "btop"
 link "fuzzel" "fuzzel"
 link "lazygit" "lazygit"
 link "gtk3" "gtk-3.0"
-link "mandara/config.toml" "mandara/config.toml"
 link "cava" "cava"
 link "spicetify" "spicetify"
 link "vesktop" "vesktop"
@@ -88,7 +87,7 @@ info "Installing dependencies..."
 
 # Check for required tools
 command -v niri >/dev/null 2>&1 || warn "niri not found - install from https://github.com/YaLTeR/niri"
-command -v mandara >/dev/null 2>&1 || warn "mandara not found - see https://github.com/theHamdiz/mandara"
+command -v dms >/dev/null 2>&1 || warn "dms not found - install: sudo pacman -S dux-shell matugen dux-gop"
 command -v fish >/dev/null 2>&1 || warn "fish not found - install: sudo pacman -S fish"
 command -v starship >/dev/null 2>&1 || warn "starship not found - install: curl -sS https://starship.rs/install.sh | sh"
 command -v fastfetch >/dev/null 2>&1 || warn "fastfetch not found - install: sudo pacman -S fastfetch"
@@ -118,12 +117,12 @@ echo ""
 info "Next steps:"
 echo "  1. Restart your terminal"
 echo "  2. Start niri: niri-session"
-echo "  3. Run: mandara setup --compositor niri --autostart"
+echo "  3. Dux Shell will auto-start with niri"
 echo ""
 info "Keybindings:"
 echo "  Mod+Return     -> Terminal"
 echo "  Mod+B          -> Browser"
 echo "  Mod+Space      -> App Launcher"
-echo "  Mod+Shift+E    -> Session Menu"
+echo "  Mod+Shift+Q    -> Session Menu"
 echo "  Mod+F1         -> Keybind Cheatsheet"
 echo ""

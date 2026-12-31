@@ -1,6 +1,6 @@
 # samuz dotfiles
 
-My personal Linux rice setup with **niri** + **Mandara** + **fish** + **starship**.
+My personal Linux rice setup with **niri** + **Dux Shell** + **fish** + **starship**.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/SamuzDev/dotfiles/main/preview.png" width="600" alt="Desktop preview">
@@ -13,7 +13,7 @@ My personal Linux rice setup with **niri** + **Mandara** + **fish** + **starship
 | Compositor | [niri](https://github.com/YaLTeR/niri) |
 | Shell | [fish](https://fishshell.com/) |
 | Prompt | [starship](https://starship.rs/) |
-| Desktop Shell | [Mandara](https://github.com/theHamdiz/mandara) |
+| Desktop Shell | [Dux Shell](https://duxlabs.dev) |
 | Terminal | [wezterm](https://wezfurlong.github.io/wezterm/) |
 | System Monitor | [btop](https://github.com/aristocratos/btop) |
 | App Launcher | [fuzzel](https://codeberg.org/dnkl/fuzzel) |
@@ -55,8 +55,6 @@ dotfiles/
 │   └── fuzzel.ini
 ├── lazygit/           # Git TUI
 │   └── config.yml
-├── mandara/           # Mandara Shell config
-│   └── config.toml
 ├── wallpapers/        # Wallpaper collection
 │   ├── wallhaven-*.jpg
 │   ├── tux.png
@@ -92,9 +90,9 @@ The installer will:
 | `Mod+Return` | Terminal |
 | `Mod+B` | Browser |
 | `Mod+Space` | App Launcher |
-| `Mod+Shift+E` | Session Menu |
-| `Ctrl+Shift+W` | Wallpaper Picker |
-| `Alt+V` | Clipboard |
+| `Mod+Shift+Q` | Session Menu |
+| `Mod+Shift+W` | Wallpaper Picker |
+| `Mod+V` | Clipboard |
 | `Mod+E` | File Manager |
 
 ## Dependencies
@@ -103,8 +101,7 @@ Install on CachyOS/Arch:
 
 ```bash
 sudo pacman -S niri fish starship fastfetch wezterm btop fuzzel lazygit eza zoxide direnv cava
-# Mandara Shell: see https://github.com/theHamdiz/mandara, then
-mandara setup --compositor niri --autostart
+sudo pacman -S dux-shell matugen dux-gop
 ```
 
 ## License

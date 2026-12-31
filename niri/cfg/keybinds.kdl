@@ -7,6 +7,21 @@ binds {
 
     Mod+Alt+S                           hotkey-overlay-title="Sora: mostrar u ocultar" { spawn "/home/samuz/Projects/sora/target/release/sora" "alternar"; }
 
+    // ─── Dux Shell (DMS) ───
+    F12                                 hotkey-overlay-title="App Launcher" { spawn "dms" "ipc" "call" "spotlight" "toggle"; }
+    Mod+Space                           hotkey-overlay-title="App Launcher" { spawn "dms" "ipc" "call" "spotlight" "toggle"; }
+    Mod+S                               hotkey-overlay-title="Control Center" { spawn "dms" "ipc" "call" "control-center" "toggle"; }
+    Mod+Shift+S                         hotkey-overlay-title="Settings" { spawn "dms" "ipc" "call" "settings" "toggle"; }
+    Mod+V                               hotkey-overlay-title="Clipboard" { spawn "dms" "ipc" "call" "clipboard" "toggle"; }
+    Mod+N                               hotkey-overlay-title="Notepad" { spawn "dms" "ipc" "call" "notepad" "toggle"; }
+    Mod+Shift+N                         hotkey-overlay-title="Clear Notifications" { spawn "dms" "ipc" "call" "notifications" "clearAll"; }
+    Mod+Shift+W                         hotkey-overlay-title="Wallpaper" { spawn "dms" "ipc" "call" "dankdash" "wallpaper"; }
+    Mod+Shift+B                         hotkey-overlay-title="Toggle Bar" { spawn "dms" "ipc" "call" "bar" "toggle"; }
+    Mod+ALT+L                           hotkey-overlay-title="Lock Screen" { spawn "dms" "ipc" "call" "lock" "lock"; }
+    Mod+Shift+Q                         hotkey-overlay-title="Session Menu" { spawn "dms" "ipc" "call" "powermenu" "toggle"; }
+    Mod+F1                              hotkey-overlay-title="Keybind Cheatsheet" { spawn "dms" "ipc" "call" "keybinds" "toggle" "niri"; }
+    Mod+Shift+C                         hotkey-overlay-title="Color Picker" { spawn "dms" "ipc" "call" "color-picker" "toggle"; }
+
     // ─── Applications ───
     Mod+Return                          hotkey-overlay-title="Open Terminal: WezTerm" { spawn "wezterm"; }
     Mod+B                               hotkey-overlay-title="Open Browser: zen browser" { spawn "zen-browser"; }
