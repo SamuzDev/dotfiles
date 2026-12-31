@@ -1,0 +1,5 @@
+[config]
+
+[templates.sonora]
+input_path = '~/.config/matugen/templates/sonora.json'
+output_path = '~/.config/sonora/themes/dms.json'
