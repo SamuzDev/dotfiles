@@ -323,7 +323,7 @@
       "config": {
         "showOnOverview": false,
         "showOnOverviewOnly": false,
-        "showOnOverlay": true
+        "showOnOverlay": false
       }
     },
     {
@@ -334,7 +334,7 @@
       "config": {
         "showOnOverview": false,
         "showOnOverviewOnly": false,
-        "showOnOverlay": true
+        "showOnOverlay": false
       }
     }
   ],
