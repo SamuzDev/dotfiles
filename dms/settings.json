@@ -14,10 +14,14 @@
       ],
       "showOnLastDisplay": true,
       "leftWidgets": [
-        "workspaceSwitcher"
+        "launcherButton",
+        "workspaceSwitcher",
+        "focusedWindow"
       ],
       "centerWidgets": [
-        "clock"
+        "music",
+        "clock",
+        "weather"
       ],
       "rightWidgets": [
         "systemTray",
@@ -25,22 +29,22 @@
         "battery",
         "controlCenterButton"
       ],
-      "spacing": 4,
-      "innerPadding": 2,
+      "spacing": 6,
+      "innerPadding": 6,
       "barInsetPadding": -1,
       "barLengthPadding": 0,
       "barLengthMode": "full",
       "barLengthPercent": 80,
-      "bottomGap": 0,
+      "bottomGap": -4,
       "attachToScreenEdge": false,
       "followInterfaceStyle": true,
-      "transparency": 0.85,
+      "transparency": 0,
       "surfaceColor": "default",
       "surfaceCustomColor": "#6750A4",
       "widgetFollowInterfaceStyle": true,
-      "widgetTransparency": 1,
+      "widgetTransparency": 0.75,
       "squareCorners": false,
-      "noBackground": true,
+      "noBackground": false,
       "widgetStyle": "pills",
       "maximizeWidgetIcons": false,
       "maximizeWidgetText": false,
@@ -166,5 +170,9 @@
         }
       ]
     }
-  ]
+  ],
+  "currentThemeName": "dynamic",
+  "currentThemeCategory": "dynamic",
+  "blurEnabled": true,
+  "cornerRadius": 16
 }
