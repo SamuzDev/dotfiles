@@ -10,13 +10,18 @@ binds {
 
     Mod+Shift+B { spawn-sh "if [ ! -f /tmp/noctalia_smart ]; then noctalia msg bar-auto-hide-set off && touch /tmp/noctalia_smart; else noctalia msg bar-auto-hide-set smart && rm /tmp/noctalia_smart; fi"; }
     Mod+V { spawn "noctalia" "msg" "panel-toggle" "clipboard"; }
+    Mod+G                               hotkey-overlay-title="Toggle Visualizer de Escritorio (cava)" { spawn "noctalia" "msg" "desktop-widgets-toggle"; }
+
+    Mod+Alt+S                           hotkey-overlay-title="Sora: mostrar u ocultar" { spawn "/home/samuz/Projects/sora/target/release/sora" "alternar"; }
 
     // ─── Applications ───
     Mod+Return                          hotkey-overlay-title="Open Terminal: WezTerm" { spawn "wezterm"; }
-    Mod+B                               hotkey-overlay-title="Open Browser: firefox" { spawn "firefox"; }
+    Mod+B                               hotkey-overlay-title="Open Browser: zen browser" { spawn "zen-browser"; }
+    Mod+U                               hotkey-overlay-title="Toggle Coucou: Mochi" { spawn "coucou" "--shortcut" "toggleIsland"; }
+    Mod+Shift+U                         hotkey-overlay-title="Quit Coucou: Mochi" { spawn "pkill" "coucou"; }
 
     // --- Noctalia ---
-    Mod+Shift+Return                    hotkey-overlay-title="Open Wallpaper Selector: noctalia wallpaper toggle" { spawn-sh "noctalia msg panel-toggle wallpaper"; }
+    Mod+Shift+W                         hotkey-overlay-title="Open Wallpaper Selector: noctalia wallpaper toggle" { spawn "noctalia" "msg" "panel-toggle" "noctalia/wallhaven:browser"; }
     Mod+S                               hotkey-overlay-title="Open Control Center: noctalia controlCenter" { spawn-sh "noctalia msg panel-toggle control-center"; }
     Mod+Shift+S                         hotkey-overlay-title="Open Settings: noctalia settings" { spawn-sh "noctalia msg settings-toggle"; }
     // Mod+F12                             hotkey-overlay-title="Open App Launcher: noctalia launcher" { spawn-sh "noctalia msg panel-toggle launcher"; }
@@ -25,11 +30,23 @@ binds {
     Mod+Shift+Q                         hotkey-overlay-title="Session Menu: noctalia sessionMenu" { spawn-sh "noctalia msg panel-toggle session"; }
     Mod+F1                              hotkey-overlay-title="Keybind Cheatsheet: noctalia cheatsheet" { spawn "noctalia" "msg" "panel-toggle" "kenn/keybind-cheatsheet:cheatsheet"; }
 
+    Mod+N 				hotkey-overlay-title="Open notes" { spawn "noctalia" "msg" "panel-toggle noctalia/notes:panel"; }
+    Mod+D { spawn "wezterm" "start" "--" "concord"; }
+
     // Please set the text editor of your choice.
     // Mod+Shift+E                               hotkey-overlay-title="Open Text Editor: Zed" { spawn "zed"; }
 
     // Please choose your own file manager.
-    Mod+E                               hotkey-overlay-title="File Manager: Nautilus" { spawn "nautilus"; }
+    Mod+E                               hotkey-overlay-title="File Manager: Thunar" { spawn "thunar"; }
+
+    // Plugins
+    // Mod+Shift+P                         hotkey-overlay-title="Plugin Manager: noctalia plugin_manager" { spawn-sh "noctalia msg panel-toggle noctalia/plugin_manager:panel"; }
+    // Mod+Shift+T                         hotkey-overlay-title="Terminal Manager: noctalia terminal_manager" { spawn-sh "noctalia msg panel-toggle noctalia/terminal_manager:panel"; }
+    Mod+Shift+G                         hotkey-overlay-title="Screen Recorder: noctalia screen_recorder" { spawn-sh "noctalia msg plugin noctalia/screen_recorder:service all toggle"; }
+    // ─── Color Picker ───
+    Mod+Shift+C                         hotkey-overlay-title="Pick Color (Screen)" { spawn-sh "noctalia msg plugin oldirtty/color_picker:service all pick"; }
+    //Mod+Shift+C                        hotkey-overlay-title="Color History Panel" { spawn-sh "noctalia msg panel-toggle oldirtty/color_picker:panel"; }
+    Mod+Shift+N                         hotkey-overlay-title="Clear Notifications" { spawn-sh "noctalia msg notifications-clear"; }
 
     // ─── Media Controls ───
     XF86AudioRaiseVolume                allow-when-locked=true { spawn-sh "noctalia msg volume-up"; }
@@ -38,8 +55,8 @@ binds {
     XF86AudioMicMute                    allow-when-locked=true { spawn-sh "noctalia msg mic-mute"; }
     XF86AudioNext                       allow-when-locked=true { spawn-sh "noctalia msg media next"; }
     XF86AudioPrev                       allow-when-locked=true { spawn-sh "noctalia msg media previous"; }
-    XF86AudioPlay                       allow-when-locked=true { spawn-sh "noctalia msg media play"; }
-    XF86AudioPause                      allow-when-locked=true { spawn-sh "noctalia msg media stop"; }
+    XF86AudioPlay                       allow-when-locked=true { spawn-sh "noctalia msg media play-pause"; }
+    XF86AudioPause                      allow-when-locked=true { spawn-sh "noctalia msg media play-pause"; }
 
     // ─── Brightness Controls ───
     XF86MonBrightnessUp                 allow-when-locked=true { spawn-sh "noctalia msg brightness-up"; }
@@ -98,6 +115,10 @@ binds {
     // ─── Workspace Switching ───
     Mod+WheelScrollDown                 cooldown-ms=150 { focus-workspace-down; }
     Mod+WheelScrollUp                   cooldown-ms=150 { focus-workspace-up; }
+
+    // Mod+J                               cooldown-ms=150  { focus-workspace-down; }
+    // Mod+K                               cooldown-ms=150  { focus-workspace-up; }
+
     Mod+CTRL+WheelScrollDown            cooldown-ms=150 { move-column-to-workspace-down; }
     Mod+CTRL+WheelScrollUp              cooldown-ms=150 { move-column-to-workspace-up; }
 
@@ -154,6 +175,9 @@ binds {
     Print                        	{ screenshot; }
     Mod+Print                        	{ screenshot-screen; }
     Alt+Print                        	{ screenshot-window; }
+
+    // ─── Cursor Scale ───
+    Mod+Shift+T                         hotkey-overlay-title="Toggle Cursor Scale" { toggle-cursor-scale; }
 
     // ─── Emergency Escape Key ───
     // Use this when a fullscreen app blocks your keybinds.

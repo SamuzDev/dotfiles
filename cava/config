@@ -15,6 +15,7 @@ bar_spacing = 0
 bar_height = 100
 
 [color]
+theme = "noctalia"
 gradient = 0
 foreground = '#ffffff'
 

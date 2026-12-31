@@ -10,7 +10,8 @@ input {
 
     touchpad {
         tap
-        natural-scroll
+        // natural-scroll
+	scroll-factor 2.5 
     }
 
     mouse {

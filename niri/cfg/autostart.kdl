@@ -1,7 +1,9 @@
 // ────────────── Startup Applications ──────────────
 // https://github.com/YaLTeR/niri/wiki/Configuration:-Miscellaneous#spawn-sh-at-startup
+//spawn-at-startup "kanata" "--cfg" "/home/samuz/.config/kanata/config.kbd"
 
     spawn-at-startup "noctalia"
     spawn-at-startup "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1"
-    spawn-at-startup "sh" "-c" "$HOME/.config/cava/update-colors.sh"
-    
+
+// Sora (asistente de voz), en su propia terminal para poder escribirle.
+// spawn-at-startup "wezterm" "start" "--cwd" "/home/samuz/Projects/sora" "--" "/home/samuz/Projects/sora/target/release/sora"

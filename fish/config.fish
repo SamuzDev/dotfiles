@@ -7,7 +7,7 @@ if status is-interactive
     command -v zoxide &> /dev/null && zoxide init fish --cmd cd | source
 
     # Noctalia LS_COLORS
-    set -gx LS_COLORS "di=38;2;203;166;247:ln=38;2;137;220;235:so=38;2;245;224;220:pi=38;2;250;179;135:ex=38;2;245;194;231:bd=38;2;180;190;254:cd=38;2;180;190;254:su=38;2;250;179;135:sg=38;2;250;179;135:tw=38;2;203;166;247:ow=38;2;203;166;247:st=38;2;205;214;244:or=38;2;250;179;135"
+    set -gx LS_COLORS "di=38;2;245;194;231:ln=38;2;137;220;235:so=38;2;245;224;220:pi=38;2;250;179;135:ex=38;2;245;194;231:bd=38;2;180;190;254:cd=38;2;180;190;254:su=38;2;250;179;135:sg=38;2;250;179;135:tw=38;2;245;194;231:ow=38;2;245;194;231:st=38;2;205;214;244:or=38;2;250;179;135"
 
     # Better ls
     command -v lsd &> /dev/null && alias ls='lsd --icon=auto --group-directories-first'
@@ -36,6 +36,9 @@ if status is-interactive
     abbr lla 'ls -la'
     abbr lt 'tree -L 2 --dirsfirst'
 
+    abbr cls 'clear'
+    abbr zed 'zeditor .'
+
     # For jumping between prompts in foot terminal
     function mark_prompt_start --on-event fish_prompt
         echo -en "\e]133;A\e\\"
@@ -46,5 +49,22 @@ if status is-interactive
     source $cConf/user-config.fish 2> /dev/null
 end
 
+# SSH agent for git commit signing
+if not set -q SSH_AUTH_SOCK
+    eval (ssh-agent -s -a /tmp/ssh-agent.sock)
+    set -gx SSH_AUTH_SOCK /tmp/ssh-agent.sock
+end
+ssh-add ~/.ssh/id_ed25519 2>/dev/null
+
 export MOZ_ENABLE_WAYLAND=1
 export GDK_BACKEND=wayland
+
+fnm env --use-on-cd | source
+
+# bun
+set --export BUN_INSTALL "$HOME/.bun"
+set --export PATH $BUN_INSTALL/bin $PATH
+
+# bun
+set --export BUN_INSTALL "$HOME/.bun"
+set --export PATH $BUN_INSTALL/bin $PATH

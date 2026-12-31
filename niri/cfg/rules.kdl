@@ -3,6 +3,32 @@
         clip-to-geometry true
     }
 
+
+    window-rule {
+        // Coincide con el nombre del proceso de wayland-bongocat
+        match app-id="bongocat"
+
+        // 1. Evita que niri lo meta en el mosaico de columnas
+        open-floating true
+
+        // 2. Controla su tamaño inicial en píxeles
+        default-column-width { fixed 250; }
+        default-window-height { fixed 200; }
+
+        // 3. (Opcional) Forzar posición en una esquina al abrirse
+        default-floating-position x=20 y=20 relative-to="top-right"
+    }
+
+    window-rule {
+        match app-id="nota_rapida"
+        open-floating true
+
+        // Niri maneja el tamaño flotante con estas propiedades:
+        default-column-width { fixed 600; }
+        default-window-height { fixed 400; }
+    }
+
+
     window-rule {
         background-effect {
           blur true
@@ -31,16 +57,15 @@
     }
 
     window-rule {
-        match app-id="org.wezfurlong.wezterm"
-    	background-effect {
-            blur true
-    	}
-    }
-
-    window-rule {
        match app-id="steam" title=r#"^notificationtoasts_\d+_desktop$"#
        default-floating-position x=10 y=10 relative-to="bottom-right"
        open-focused false
+    }
+
+
+    window-rule {
+        match app-id="spotify"
+        opacity 0.83
     }
 
     layer-rule {
