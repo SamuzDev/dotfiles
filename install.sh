@@ -1,6 +1,6 @@
 #!/bin/bash
 # Dotfiles installer for samuz's setup
-# niri + noctalia + fish + starship
+# niri + mandara + fish + starship
 
 set -e
 
@@ -60,18 +60,11 @@ link "btop" "btop"
 link "fuzzel" "fuzzel"
 link "lazygit" "lazygit"
 link "gtk3" "gtk-3.0"
-link "noctalia" "noctalia"
+link "mandara/config.toml" "mandara/config.toml"
 link "cava" "cava"
 link "spicetify" "spicetify"
 link "vesktop" "vesktop"
 link "vencord" "Vencord"
-
-# Noctalia state and plugins (not in ~/.config/)
-info "Setting up noctalia state and plugins..."
-mkdir -p "$HOME/.local/state/noctalia"
-mkdir -p "$HOME/.local/share/noctalia"
-ln -sf "$DOTFILES_DIR/noctalia/settings.toml" "$HOME/.local/state/noctalia/settings.toml" && success "Linked noctalia settings.toml"
-ln -sf "$DOTFILES_DIR/noctalia/plugins" "$HOME/.local/share/noctalia/plugins" && success "Linked noctalia plugins"
 
 # Firefox configs (go to ~/.mozilla/firefox/ not ~/.config/)
 info "Linking Firefox configs..."
@@ -95,7 +88,7 @@ info "Installing dependencies..."
 
 # Check for required tools
 command -v niri >/dev/null 2>&1 || warn "niri not found - install from https://github.com/YaLTeR/niri"
-command -v noctalia >/dev/null 2>&1 || warn "noctalia not found - install from https://noctalia.dev"
+command -v mandara >/dev/null 2>&1 || warn "mandara not found - see https://github.com/theHamdiz/mandara"
 command -v fish >/dev/null 2>&1 || warn "fish not found - install: sudo pacman -S fish"
 command -v starship >/dev/null 2>&1 || warn "starship not found - install: curl -sS https://starship.rs/install.sh | sh"
 command -v fastfetch >/dev/null 2>&1 || warn "fastfetch not found - install: sudo pacman -S fastfetch"
@@ -125,13 +118,12 @@ echo ""
 info "Next steps:"
 echo "  1. Restart your terminal"
 echo "  2. Start niri: niri-session"
-echo "  3. Noctalia will auto-start with niri"
+echo "  3. Run: mandara setup --compositor niri --autostart"
 echo ""
 info "Keybindings:"
 echo "  Mod+Return     -> Terminal"
 echo "  Mod+B          -> Browser"
-echo "  Mod+F12        -> App Launcher"
-echo "  Mod+S          -> Control Center"
-echo "  Mod+Shift+Q    -> Session Menu"
+echo "  Mod+Space      -> App Launcher"
+echo "  Mod+Shift+E    -> Session Menu"
 echo "  Mod+F1         -> Keybind Cheatsheet"
 echo ""

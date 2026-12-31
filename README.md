@@ -1,6 +1,6 @@
 # samuz dotfiles
 
-My personal Linux rice setup with **niri** + **noctalia** + **fish** + **starship**.
+My personal Linux rice setup with **niri** + **Mandara** + **fish** + **starship**.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/SamuzDev/dotfiles/main/preview.png" width="600" alt="Desktop preview">
@@ -13,7 +13,7 @@ My personal Linux rice setup with **niri** + **noctalia** + **fish** + **starshi
 | Compositor | [niri](https://github.com/YaLTeR/niri) |
 | Shell | [fish](https://fishshell.com/) |
 | Prompt | [starship](https://starship.rs/) |
-| Theme | [noctalia](https://noctalia.dev) |
+| Desktop Shell | [Mandara](https://github.com/theHamdiz/mandara) |
 | Terminal | [wezterm](https://wezfurlong.github.io/wezterm/) |
 | System Monitor | [btop](https://github.com/aristocratos/btop) |
 | App Launcher | [fuzzel](https://codeberg.org/dnkl/fuzzel) |
@@ -27,7 +27,6 @@ My personal Linux rice setup with **niri** + **noctalia** + **fish** + **starshi
 dotfiles/
 ├── niri/              # Niri compositor config
 │   ├── config.kdl
-│   ├── noctalia.kdl   # Noctalia theme integration
 │   └── cfg/
 │       ├── animation.kdl
 │       ├── autostart.kdl
@@ -56,6 +55,8 @@ dotfiles/
 │   └── fuzzel.ini
 ├── lazygit/           # Git TUI
 │   └── config.yml
+├── mandara/           # Mandara Shell config
+│   └── config.toml
 ├── wallpapers/        # Wallpaper collection
 │   ├── wallhaven-*.jpg
 │   ├── tux.png
@@ -68,7 +69,7 @@ dotfiles/
 
 ## Wallpapers
 
-Wallpapers are included in the repo and copied to `~/.config/wallpapers` during installation. Noctalia uses them for theme generation via `Mod+Shift+Return`.
+Wallpapers are included in the repo and copied to `~/.config/wallpapers` during installation.
 
 ## Installation
 
@@ -90,13 +91,10 @@ The installer will:
 |-----|--------|
 | `Mod+Return` | Terminal |
 | `Mod+B` | Browser |
-| `Mod+F12` | App Launcher |
-| `Mod+S` | Control Center |
-| `Mod+Shift+Q` | Session Menu |
-| `Mod+F1` | Keybind Cheatsheet |
-| `Mod+Shift+Return` | Wallpaper Selector |
-| `Mod+ALT+L` | Lock Screen |
-| `Mod+V` | Clipboard |
+| `Mod+Space` | App Launcher |
+| `Mod+Shift+E` | Session Menu |
+| `Ctrl+Shift+W` | Wallpaper Picker |
+| `Alt+V` | Clipboard |
 | `Mod+E` | File Manager |
 
 ## Dependencies
@@ -105,8 +103,8 @@ Install on CachyOS/Arch:
 
 ```bash
 sudo pacman -S niri fish starship fastfetch wezterm btop fuzzel lazygit eza zoxide direnv cava
-# noctalia from AUR
-yay -S noctalia
+# Mandara Shell: see https://github.com/theHamdiz/mandara, then
+mandara setup --compositor niri --autostart
 ```
 
 ## License

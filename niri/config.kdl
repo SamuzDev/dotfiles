@@ -7,7 +7,5 @@ include "./cfg/layout.kdl"
 include "./cfg/rules.kdl"
 include "./cfg/misc.kdl"
 
-
-
-
-include "noctalia.kdl"
+// Mandara Shell (generated rules, binds and colors)
+include optional=true "/home/samuz/.config/mandara/generated/niri.kdl"
