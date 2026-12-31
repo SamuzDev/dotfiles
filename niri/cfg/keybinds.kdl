@@ -24,6 +24,8 @@ binds {
 
     Ctrl+Shift+W                        hotkey-overlay-title="Wallhaven" { spawn "dms" "ipc" "call" "wallhavenCarousel" "toggle"; }
 
+    Mod+G                               hotkey-overlay-title="Widgets" { spawn-sh "dms ipc call desktopWidget toggleEnabled dw_clock; dms ipc call desktopWidget toggleEnabled dw_sys"; }
+
     // ─── Applications ───
     Mod+Return                          hotkey-overlay-title="Open Terminal: WezTerm" { spawn "wezterm"; }
     Mod+B                               hotkey-overlay-title="Open Browser: zen browser" { spawn "zen-browser"; }

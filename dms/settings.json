@@ -321,8 +321,9 @@
       "name": "Reloj",
       "enabled": true,
       "config": {
-        "showOnOverview": true,
-        "showOnOverviewOnly": true
+        "showOnOverview": false,
+        "showOnOverviewOnly": false,
+        "showOnOverlay": true
       }
     },
     {
@@ -331,8 +332,9 @@
       "name": "Sistema",
       "enabled": true,
       "config": {
-        "showOnOverview": true,
-        "showOnOverviewOnly": true
+        "showOnOverview": false,
+        "showOnOverviewOnly": false,
+        "showOnOverlay": true
       }
     }
   ],
