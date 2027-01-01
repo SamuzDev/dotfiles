@@ -333,5 +333,6 @@
   "blurWallpaperOnOverview": true,
   "blurredWallpaperLayer": true,
   "useAutoLocation": false,
-  "fontFamily": "JetBrainsMono Nerd Font"
+  "fontFamily": "JetBrainsMono Nerd Font",
+  "barElevationEnabled": false
 }
