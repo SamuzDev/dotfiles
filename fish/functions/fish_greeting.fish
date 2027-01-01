@@ -11,6 +11,12 @@
 
 function fish_greeting
     if command -v fastfetch > /dev/null
-        fastfetch
+        # una imagen al azar de ~/.config/fastfetch/art; sin imágenes, el logo de config.jsonc
+        set -l art ~/.config/fastfetch/art/*.png
+        if set -q art[1]
+            fastfetch --logo (random choice $art)
+        else
+            fastfetch
+        end
     end
 end
