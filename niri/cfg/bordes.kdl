@@ -1,0 +1,5 @@
+// Bordes casi blancos, como la píldora del escritorio; va después de dms/colors.kdl para ganarle.
+layout {
+    focus-ring { active-color "#e3e2e9"; }
+    border { active-color "#e3e2e9"; }
+}

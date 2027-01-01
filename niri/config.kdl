@@ -8,4 +8,5 @@ include "./cfg/rules.kdl"
 include "./cfg/misc.kdl"
 
 include optional=true "dms/colors.kdl"
+include "./cfg/bordes.kdl"
 include optional=true "dms/wpblur.kdl"
