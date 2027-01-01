@@ -24,6 +24,9 @@
         "weather"
       ],
       "rightWidgets": [
+        "catWidget",
+        "networkIndicator",
+        "discordVoice",
         "claudeCodeUsage",
         "systemTray",
         "notificationButton",
@@ -319,7 +322,7 @@
       "id": "dw_clock",
       "widgetType": "desktopClock",
       "name": "Reloj",
-      "enabled": true,
+      "enabled": false,
       "config": {
         "showOnOverview": false,
         "showOnOverviewOnly": false,
@@ -330,7 +333,7 @@
       "id": "dw_sys",
       "widgetType": "systemMonitor",
       "name": "Sistema",
-      "enabled": true,
+      "enabled": false,
       "config": {
         "showOnOverview": false,
         "showOnOverviewOnly": false,
