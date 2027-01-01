@@ -12,36 +12,9 @@ config.window_close_confirmation = "NeverPrompt"
 config.hide_tab_bar_if_only_one_tab = true
 config.use_fancy_tab_bar = false
 
--- Tema: cálido
-config.colors = {
-    foreground = "#e8ddd0",
-    background = "#17130f",
-    cursor_bg = "#e8ddd0",
-    cursor_fg = "#17130f",
-    cursor_border = "#e8ddd0",
-    selection_bg = "#3a312a",
-    selection_fg = "#d8a86a",
-    ansi = {
-        "#3a312a", -- black
-        "#ffb4ab", -- red
-        "#c9b27c", -- green
-        "#d8a86a", -- yellow
-        "#e8ddd0", -- blue
-        "#a8795c", -- magenta
-        "#b9a48c", -- cyan
-        "#e8ddd0", -- white
-    },
-    brights = {
-        "#7c6c5c", -- black
-        "#ffb4ab", -- red
-        "#c9b27c", -- green
-        "#d8a86a", -- yellow
-        "#e8ddd0", -- blue
-        "#a8795c", -- magenta
-        "#b9a48c", -- cyan
-        "#e8ddd0", -- white
-    },
-}
+-- Tema: colores que DMS saca del wallpaper
+config.color_scheme = "dank-theme"
+wezterm.add_to_config_reload_watch_list(wezterm.config_dir .. "/colors/dank-theme.toml")
 
 -- Shift+Enter -> ESC + CR (igual que en Alacritty)
 config.keys = {
