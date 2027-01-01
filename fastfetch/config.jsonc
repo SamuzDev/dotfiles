@@ -74,6 +74,7 @@
         "break",
         {
             "type": "packages",
+            "format": "{all}",
             "key": "  pkgs",
             "slow": true
         },
