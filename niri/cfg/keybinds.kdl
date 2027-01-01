@@ -11,6 +11,7 @@ binds {
     F12                                 hotkey-overlay-title="App Launcher" { spawn "dms" "ipc" "call" "spotlight" "toggle"; }
     Mod+Space                           hotkey-overlay-title="Cambiar idioma" { spawn-sh "~/.config/niri/scripts/kb-layout.sh"; }
     Mod+S                               hotkey-overlay-title="Control Center" { spawn "dms" "ipc" "call" "control-center" "toggle"; }
+    Mod+Shift+M                         hotkey-overlay-title="Media" { spawn "dms" "ipc" "call" "dash" "toggle" "media"; }
     Mod+Shift+S                         hotkey-overlay-title="Settings" { spawn "dms" "ipc" "call" "settings" "toggle"; }
     Mod+V                               hotkey-overlay-title="Clipboard" { spawn "dms" "ipc" "call" "clipboard" "toggle"; }
     Mod+N                               hotkey-overlay-title="Notepad" { spawn "dms" "ipc" "call" "notepad" "toggle"; }
@@ -25,6 +26,7 @@ binds {
     Ctrl+Shift+W                        hotkey-overlay-title="Wallhaven" { spawn "dms" "ipc" "call" "wallhavenCarousel" "toggle"; }
 
     Mod+G                               hotkey-overlay-title="Widgets" { spawn-sh "dms ipc call desktopWidget toggleEnabled dw_clock; dms ipc call desktopWidget toggleEnabled dw_sys"; }
+    Mod+A                               hotkey-overlay-title="Bandeja: mostrar u ocultar" { spawn "/home/samuz/.config/niri/scripts/bandeja.sh"; }
 
     // ─── Applications ───
     Mod+Return                          hotkey-overlay-title="Open Terminal: WezTerm" { spawn "wezterm"; }
