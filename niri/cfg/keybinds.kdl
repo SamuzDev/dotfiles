@@ -29,6 +29,7 @@ binds {
     Mod+A                               hotkey-overlay-title="Bandeja: mostrar u ocultar" { spawn "/home/samuz/.config/niri/scripts/bandeja.sh"; }
     Mod+Shift+A                         hotkey-overlay-title="Gato GPU: mostrar u ocultar" { spawn "/home/samuz/.config/niri/scripts/bandeja.sh" "gatoGpu"; }
     Mod+I                               hotkey-overlay-title="Notificaciones" { spawn "dms" "ipc" "call" "notifications" "toggle"; }
+    Mod+Shift+U                         hotkey-overlay-title="Uso de Claude: mostrar u ocultar" { spawn "/home/samuz/.config/niri/scripts/bandeja.sh" "claudeCodeUsage"; }
 
     // ─── Applications ───
     Mod+Return                          hotkey-overlay-title="Open Terminal: WezTerm" { spawn "wezterm"; }

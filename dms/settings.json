@@ -26,6 +26,10 @@
       ],
       "rightWidgets": [
         {
+          "id": "claudeCodeUsage",
+          "enabled": true
+        },
+        {
           "id": "gatoGpu",
           "enabled": true
         },
