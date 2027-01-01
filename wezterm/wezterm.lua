@@ -7,39 +7,39 @@ config.font = wezterm.font("JetBrainsMono Nerd Font")
 config.font_size = 11.0
 
 -- Ventana
-config.window_background_opacity = 0.7
+config.window_background_opacity = 0.88
 config.window_close_confirmation = "NeverPrompt"
 config.hide_tab_bar_if_only_one_tab = true
 config.use_fancy_tab_bar = false
 
--- Tema: noctalia
+-- Tema: cálido
 config.colors = {
-    foreground = "#e2e2e2",
-    background = "#131313",
-    cursor_bg = "#e2e2e2",
-    cursor_fg = "#131313",
-    cursor_border = "#e2e2e2",
-    selection_bg = "#474747",
-    selection_fg = "#c6c6c6",
+    foreground = "#e8ddd0",
+    background = "#17130f",
+    cursor_bg = "#e8ddd0",
+    cursor_fg = "#17130f",
+    cursor_border = "#e8ddd0",
+    selection_bg = "#3a312a",
+    selection_fg = "#d8a86a",
     ansi = {
-        "#474747", -- black
+        "#3a312a", -- black
         "#ffb4ab", -- red
-        "#ffffff", -- green
-        "#c6c6c6", -- yellow
-        "#e2e2e2", -- blue
-        "#7d7d7d", -- magenta
-        "#ababab", -- cyan
-        "#e2e2e2", -- white
+        "#c9b27c", -- green
+        "#d8a86a", -- yellow
+        "#e8ddd0", -- blue
+        "#a8795c", -- magenta
+        "#b9a48c", -- cyan
+        "#e8ddd0", -- white
     },
     brights = {
-        "#919191", -- black
+        "#7c6c5c", -- black
         "#ffb4ab", -- red
-        "#ffffff", -- green
-        "#c6c6c6", -- yellow
-        "#e2e2e2", -- blue
-        "#7d7d7d", -- magenta
-        "#ababab", -- cyan
-        "#e2e2e2", -- white
+        "#c9b27c", -- green
+        "#d8a86a", -- yellow
+        "#e8ddd0", -- blue
+        "#a8795c", -- magenta
+        "#b9a48c", -- cyan
+        "#e8ddd0", -- white
     },
 }
 
