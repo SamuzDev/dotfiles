@@ -73,7 +73,7 @@
         "break",
         {
             "type": "packages",
-            "format": "{all}",
+            "format": "{pacman} pacman · {flatpak-user} flatpak",
             "key": "  pkgs",
             "slow": true
         },
