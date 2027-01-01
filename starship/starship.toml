@@ -2,7 +2,7 @@ palette = "noctalia"
 add_newline = false
 
 format = "$username$directory$character"
-right_format = "$nodejs${custom.rustc}$golang$git_branch$git_status"
+right_format = "$nodejs$rust$golang$git_branch$git_status"
 
 scan_timeout = 100
 
@@ -25,8 +25,6 @@ success_symbol = "[→](bold pink)"
 error_symbol = "[→](bold red)"
 
 [nodejs]
-detect_folders = []
-detect_extensions = []  # solo en proyectos con package.json y similares
 symbol = ""
 style = "bold green"
 format = "[$symbol $version]($style) "
@@ -48,14 +46,6 @@ stashed = ""
 symbol = ""
 style = "bold peach"
 format = "[$symbol $version]($style) "
-
-# la versión de Rust siempre visible
-[custom.rustc]
-command = "rustc --version | cut -d' ' -f2"
-when = true
-symbol = "\ue7a8"
-style = "bold text"
-format = "[$symbol $output]($style) "
 
 [golang]
 symbol = ""
