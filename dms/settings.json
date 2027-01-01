@@ -14,7 +14,12 @@
       ],
       "showOnLastDisplay": true,
       "leftWidgets": [
-        "workspaceSwitcher"
+        {
+          "id": "workspaceSwitcher",
+          "enabled": true,
+          "workspaceColorMode": "surfaceText",
+          "workspaceFocusedCustomColor": "#ffffff"
+        }
       ],
       "centerWidgets": [
         "clock"
