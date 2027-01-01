@@ -19,6 +19,6 @@ input {
         // accel-speed 0.0
     }
 
-    focus-follows-mouse
+    focus-follows-mouse max-scroll-amount="0%"
     workspace-auto-back-and-forth
 }
