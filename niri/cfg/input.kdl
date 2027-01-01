@@ -2,7 +2,6 @@ input {
     keyboard {
         xkb {
             layout "us,latam"
-            options "grp:win_space_toggle"
         }
         
         numlock

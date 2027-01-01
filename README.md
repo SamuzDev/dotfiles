@@ -89,7 +89,8 @@ The installer will:
 |-----|--------|
 | `Mod+Return` | Terminal |
 | `Mod+B` | Browser |
-| `Mod+Space` | App Launcher |
+| `F12` | App Launcher |
+| `Mod+Space` | Cambiar idioma |
 | `Mod+Shift+Q` | Session Menu |
 | `Mod+Shift+W` | Wallpaper Picker |
 | `Mod+V` | Clipboard |
