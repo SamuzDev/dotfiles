@@ -30,7 +30,7 @@ binds {
     Mod+Return                          hotkey-overlay-title="Open Terminal: WezTerm" { spawn "wezterm"; }
     Mod+B                               hotkey-overlay-title="Open Browser: zen browser" { spawn "zen-browser"; }
 
-    Mod+D { spawn "wezterm" "start" "--" "concord"; }
+    Mod+D                               hotkey-overlay-title="Discord" { spawn "discord"; }
 
     // Please set the text editor of your choice.
     // Mod+Shift+E                               hotkey-overlay-title="Open Text Editor: Zed" { spawn "zed"; }
