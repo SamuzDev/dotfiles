@@ -1,80 +1,109 @@
 {
     "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
     "logo": {
-        "type": "small",
-        "padding": { "top": 1, "left": 2, "right": 4 }
+        "type": "builtin",
+        "source": "cachyos_small",
+        "color": {
+            "1": "blue",
+            "2": "cyan"
+        },
+        "padding": {
+            "top": 3,
+            "left": 2,
+            "right": 4
+        }
     },
     "display": {
-        "separator": " ",
-        "color": {
-            "keys": "#a6adc8",
-            "output": "#cdd6f4"
-        },
-        "key": {
-            "width": 12
-        }
+        "separator": "  "
     },
     "modules": [
         "break",
-        "break",
-        "break",
+        {
+            "type": "title",
+            "format": "  {#1;34}{user-name}{#34}@{#1;36}{host-name}{#}"
+        },
+        {
+            "type": "custom",
+            "format": "{#34}\u256d\u2500\u2500\u2500 system \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e{#}"
+        },
         {
             "type": "os",
-            "key": "  os",
-            "format": "{2}"
+            "key": "  \uf303  os    ",
+            "keyColor": "blue",
+            "format": "{name}"
         },
         {
             "type": "kernel",
-            "key": "  kernel",
-            "format": "{2}"
+            "key": "  \uf17c  kernel",
+            "keyColor": "blue",
+            "format": "{release}"
+        },
+        {
+            "type": "packages",
+            "key": "  \uf187  pkgs  ",
+            "keyColor": "blue",
+            "format": "{pacman} pacman \u00b7 {flatpak-user} flatpak"
         },
         {
             "type": "shell",
-            "key": "  shell",
-            "format": "{2}"
+            "key": "  \uf120  shell ",
+            "keyColor": "blue",
+            "format": "{pretty-name}"
         },
         {
             "type": "wm",
-            "key": "  wm",
-            "format": "{1}"
+            "key": "  \uf2d2  wm    ",
+            "keyColor": "blue",
+            "format": "{pretty-name}"
         },
         {
             "type": "terminal",
-            "key": "  term",
-            "format": "{2}"
+            "key": "  \uf489  term  ",
+            "keyColor": "blue",
+            "format": "{pretty-name}"
         },
-        "break",
+        {
+            "type": "custom",
+            "format": "{#34}\u251c\u2500\u2500\u2500 hardware \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524{#}"
+        },
         {
             "type": "cpu",
-            "key": "  cpu",
-            "format": "{1}"
+            "key": "  \uf2db  cpu   ",
+            "keyColor": "cyan",
+            "format": "{name}"
         },
         {
             "type": "gpu",
-            "key": "  gpu",
-            "format": "{1}"
+            "key": "  \uf108  gpu   ",
+            "keyColor": "cyan",
+            "format": "{name}"
         },
         {
             "type": "memory",
-            "key": "  mem",
-            "format": "{1}"
+            "key": "  \uf1c0  ram   ",
+            "keyColor": "cyan",
+            "format": "{used} / {total}"
+        },
+        {
+            "type": "disk",
+            "key": "  \uf0a0  disk  ",
+            "keyColor": "cyan",
+            "folders": "/",
+            "format": "{size-used} / {size-total}"
         },
         {
             "type": "uptime",
-            "key": "  uptime"
+            "key": "  \uf017  up    ",
+            "keyColor": "cyan"
         },
-        "break",
         {
-            "type": "packages",
-            "format": "{pacman} pacman · {flatpak-user} flatpak",
-            "key": "  pkgs",
-            "slow": true
+            "type": "custom",
+            "format": "{#34}\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f{#}"
         },
-        "break",
         {
-            "type": "colors",
-            "key": "  ",
-            "symbol": " "
-        }
+            "type": "custom",
+            "format": "  {#31}\uf111  {#32}\uf111  {#33}\uf111  {#34}\uf111  {#35}\uf111  {#36}\uf111  {#37}\uf111{#}"
+        },
+        "break"
     ]
 }
