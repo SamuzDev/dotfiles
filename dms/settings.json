@@ -14,24 +14,16 @@
       ],
       "showOnLastDisplay": true,
       "leftWidgets": [
-        "workspaceSwitcher",
-        "focusedWindow"
+        "workspaceSwitcher"
       ],
       "centerWidgets": [
-        "music",
-        "clock",
-        "weather"
+        "clock"
       ],
       "rightWidgets": [
-        "discordVoice",
-        "claudeCodeUsage",
-        "systemTray",
-        "notificationButton",
-        "battery",
-        "controlCenterButton"
+        "battery"
       ],
-      "spacing": 10,
-      "innerPadding": 6,
+      "spacing": 6,
+      "innerPadding": 2,
       "barInsetPadding": -1,
       "barLengthPadding": 0,
       "barLengthMode": "full",
@@ -45,7 +37,7 @@
       "widgetFollowInterfaceStyle": false,
       "widgetTransparency": 0.88,
       "squareCorners": false,
-      "noBackground": false,
+      "noBackground": true,
       "widgetStyle": "pills",
       "maximizeWidgetIcons": false,
       "maximizeWidgetText": false,
@@ -59,7 +51,7 @@
       "borderColor": "surfaceText",
       "borderOpacity": 1,
       "borderThickness": 1,
-      "widgetOutlineEnabled": true,
+      "widgetOutlineEnabled": false,
       "widgetOutlineColor": "primary",
       "widgetOutlineOpacity": 0.7,
       "widgetOutlineThickness": 2,
