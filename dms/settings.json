@@ -345,5 +345,6 @@
   "useAutoLocation": false,
   "fontFamily": "JetBrainsMono Nerd Font",
   "barElevationEnabled": false,
-  "bluetoothMprisEnabled": false
+  "bluetoothMprisEnabled": false,
+  "widgetActiveColor": "surfaceText"
 }
