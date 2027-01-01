@@ -25,6 +25,7 @@
         "clock"
       ],
       "rightWidgets": [
+        "systemTray",
         "battery"
       ],
       "spacing": 6,
