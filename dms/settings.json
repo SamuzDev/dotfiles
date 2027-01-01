@@ -26,6 +26,10 @@
       ],
       "rightWidgets": [
         {
+          "id": "gatoGpu",
+          "enabled": true
+        },
+        {
           "id": "systemTray",
           "enabled": false
         },
@@ -268,7 +272,8 @@
       "id": "diskUsage",
       "enabled": true,
       "w": 3.5,
-      "h": 1
+      "h": 1,
+      "mountPath": "/"
     },
     {
       "id": "doNotDisturb",

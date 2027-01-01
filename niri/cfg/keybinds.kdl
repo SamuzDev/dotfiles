@@ -27,6 +27,8 @@ binds {
 
     Mod+G                               hotkey-overlay-title="Widgets" { spawn-sh "dms ipc call desktopWidget toggleEnabled dw_clock; dms ipc call desktopWidget toggleEnabled dw_sys"; }
     Mod+A                               hotkey-overlay-title="Bandeja: mostrar u ocultar" { spawn "/home/samuz/.config/niri/scripts/bandeja.sh"; }
+    Mod+Shift+A                         hotkey-overlay-title="Gato GPU: mostrar u ocultar" { spawn "/home/samuz/.config/niri/scripts/bandeja.sh" "gatoGpu"; }
+    Mod+I                               hotkey-overlay-title="Notificaciones" { spawn "dms" "ipc" "call" "notifications" "toggle"; }
 
     // ─── Applications ───
     Mod+Return                          hotkey-overlay-title="Open Terminal: WezTerm" { spawn "wezterm"; }

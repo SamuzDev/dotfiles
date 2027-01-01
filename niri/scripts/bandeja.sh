@@ -1,6 +1,6 @@
 #!/bin/sh
-# Muestra u oculta los iconos de bandeja en la barra de DMS.
+# Muestra u oculta un widget del lado derecho de la barra: bandeja.sh [id] (por defecto, la bandeja).
 f=$HOME/.config/dms/settings.json
 t=$(mktemp)
-jq '.barConfigs[0].rightWidgets |= map(if . == "systemTray" or (type == "object" and .id == "systemTray") then {id: "systemTray", enabled: ((type == "object" and .enabled == false))} else . end)' "$f" > "$t" && cat "$t" > "$f"
+jq --arg w "${1:-systemTray}" '.barConfigs[0].rightWidgets |= map(if . == $w or (type == "object" and .id == $w) then {id: $w, enabled: ((type == "object" and .enabled == false))} else . end)' "$f" > "$t" && cat "$t" > "$f"
 rm -f "$t"
