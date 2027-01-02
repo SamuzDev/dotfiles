@@ -1,0 +1,6 @@
+[Unit]
+Description=Folder color follows the theme
+
+[Service]
+Type=oneshot
+ExecStart=%h/.config/niri/scripts/folder-color.sh

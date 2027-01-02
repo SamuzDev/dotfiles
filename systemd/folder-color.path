@@ -1,0 +1,8 @@
+[Unit]
+Description=Watch theme colors
+
+[Path]
+PathChanged=%h/.config/wezterm/colors/dank-theme.toml
+
+[Install]
+WantedBy=default.target
