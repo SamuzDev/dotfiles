@@ -22,7 +22,7 @@ binds {
     Mod+Shift+Q                         hotkey-overlay-title="Session Menu" { spawn "dms" "ipc" "call" "powermenu" "toggle"; }
     Mod+F1                              hotkey-overlay-title="Keybind Cheatsheet" { spawn "dms" "ipc" "call" "keybinds" "toggle" "niri"; }
     Mod+Shift+C                         hotkey-overlay-title="Color Picker" { spawn "dms" "ipc" "call" "color-picker" "toggle"; }
-    Mod+P                               hotkey-overlay-title="Cuentagotas: copiar color de la pantalla" { spawn "hyprpicker" "-a"; }
+    Mod+P                               hotkey-overlay-title="Cuentagotas: copiar color de la pantalla" { spawn "dms" "color" "pick" "-a"; }
 
     Ctrl+Shift+W                        hotkey-overlay-title="Wallhaven" { spawn "dms" "ipc" "call" "wallhavenCarousel" "toggle"; }
 
